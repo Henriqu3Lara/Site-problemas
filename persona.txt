@@ -1,0 +1,21 @@
+Persona: João Silva
+
+Idade: 28 anos
+Profissão: Analista de TI
+
+João tem uma rotina corrida e usa o computador para quase tudo. Gosta de praticidade e costuma pesquisar antes de comprar produtos tecnológicos.
+
+Comportamento:
+Acessa pelo computador, prefere sites rápidos e organizados.
+
+Dores:
+Sites lentos, informações confusas e processos demorados.
+
+Necessidades:
+Navegação simples, conteúdo direto e boas descrições.
+
+Objetivo:
+Comprar tecnologia de forma rápida e sem complicação.
+
+Frase:
+“Se for difícil, eu procuro outro site.”

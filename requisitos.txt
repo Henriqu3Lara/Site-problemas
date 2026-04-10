@@ -1,0 +1,17 @@
+Requisitos Funcionais:
+1: O site deve exibir produtos
+2: O usuário deve navegar entre páginas
+3: O site deve ter página de contato
+4: O site deve carregar imagens
+
+
+Requisitos Não Funcionais:
+1: O site deve ser responsivo
+2: Tempo de carregamento rápido
+3: Interface simples e intuitiva
+4: Compatível com navegadores modernos
+
+
+Regras de Negócio:
+Produtos devem conter nome, preço e descrição
+Informações devem ser claras e objetivas

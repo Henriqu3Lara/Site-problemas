@@ -1,0 +1,27 @@
+INDEX.HTML
+
+Título genérico
+Texto gigante e confuso
+Imagem sem alt
+Link quebrado (contatoo.html)
+Sem meta description
+Sem estrutura (header, nav, etc.)
+
+PRODUTOS.HTML
+
+Descrições ruins (longas ou pobres)
+Imagens sem alt
+Sem preços
+Sem organização (sem listas, sem padrão)
+Falta de navegação completa
+Sem SEO
+
+CONTATO.HTML
+
+Sem validação de formulário
+Campo de email não usa type="email"
+Sem labels acessíveis
+Sem feedback de envio
+Sem segurança
+Design inexistente
+
